@@ -1,8 +1,8 @@
-# Hi, I'm Vaishnavi Sule 👋
+# Hi, I'm Vaishnavi Sule 
 
 🎓 Computer Science Engineering (CSE) Student
 💡 Passionate about IoT and Smart Systems
-📍 India
+ India
 
 ---
 
